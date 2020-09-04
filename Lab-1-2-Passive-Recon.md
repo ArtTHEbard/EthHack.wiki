@@ -23,4 +23,6 @@
   * -d = domain, -t file type, -l amount of docs, -o output
 * Issues
   * HTTP error 429: Too many requests
+  * Solution: Google API needs time to reset. Due to the use of multiple tools from the same IP, my IP was timed out. 
+
 
