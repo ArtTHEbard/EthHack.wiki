@@ -16,7 +16,13 @@ Lab 4-1
   * Syntax: ncrack [Options] [target]
   * Tags: Similar to Nmap (t1-5 for speed), -P password file, -U username file, --user (specify username), -oN (output to file)
   *  Have to specify service with port after target ip 
+
 * Hydra
   * Syntax: hydra [[[-l LOGIN|-L FILE] [-p PASS|-P FILE]] | [-C FILE]] [-e nsr] [-o FILE] [-t TASKS] [-M FILE [-T TASKS]] [-w TIME] [-W TIME] [-f] [-s PORT] [-x MIN:MAX:CHARSET] [-SuvV46] [service://server[:PORT][/OPT]]
   * ex: hydra -l joe.eastman -P eastpass2.txt ssh://192.168.4.246 
- 
+
+Assignment 4-1
+* Metasploit
+  * Initializing MS
+  * https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/
+* 
