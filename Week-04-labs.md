@@ -18,4 +18,5 @@ Lab 4-1
   *  Have to specify service with port after target ip 
 * Hydra
   * Syntax: hydra [[[-l LOGIN|-L FILE] [-p PASS|-P FILE]] | [-C FILE]] [-e nsr] [-o FILE] [-t TASKS] [-M FILE [-T TASKS]] [-w TIME] [-W TIME] [-f] [-s PORT] [-x MIN:MAX:CHARSET] [-SuvV46] [service://server[:PORT][/OPT]]
+  * ex: hydra -l joe.eastman -P eastpass2.txt ssh://192.168.4.246 
  
