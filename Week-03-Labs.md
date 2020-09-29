@@ -5,7 +5,7 @@
   * 1 - 192.168.158.128
   * 2 - 192.168.158.129
 * Syntax: nmap <options> --script <category> <target>
-* Useful categories: default, auth, vuln
+* Useful categories: default, auth(These scripts deal with authentication credentials (or bypassing them) on the target system. Examples include x11-access, ftp-anon, and oracle-enum-users. Scripts which use brute force attacks to determine credentials are placed in the brute category instead.), vuln(These scripts check for specific known vulnerabilities and generally only report results if they are found. Examples include realvnc-auth-bypass and afp-path-vuln.)
 * Tips: USE THE -T5 FLAG IF POSSIBLE
 
 ## Nessus
