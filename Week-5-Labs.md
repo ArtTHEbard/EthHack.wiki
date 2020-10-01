@@ -7,5 +7,6 @@
 * services: see services on targets
 * Using a Metasploit Module: use (path to module)
   * Using MySQL Module Variable: set: see variables
+  * unset: unset a value
   * exploit: run exploit
 
