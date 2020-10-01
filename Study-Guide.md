@@ -28,8 +28,9 @@ Not as in depth
 * Pen test
 * Includes exploitation
 * ID proven vulnerabilities
-* Differences between Pen Testing and Attacks
- 
+### Differences between Pen Testing and Attacks
+* Pen Test is to find vulnerabilities in order to benefit the client, Attacks look to harm the client
+* Pen testing rarely exploits findings, attacks aim to exploit their found vulns.
 ### Rules of Engagement
 * Provides protection for the tester
 * Provides a scope for the organization of where the tester can go
