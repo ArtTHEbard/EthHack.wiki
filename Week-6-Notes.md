@@ -37,4 +37,4 @@
   * Now when you enter the subshell - the new shell will execute the arbitrary code during bash startup
 * Example
   * $env x= '() {:;}; echo shocked' bash -c "echo VULNERABLE"
-
+* CGI-based web server are vulnerably to Shellshock
