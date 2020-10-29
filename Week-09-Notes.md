@@ -24,5 +24,9 @@
   * /etc/passwd -> "apsdpOIUHfh23" 
 * Scrambling
   * strrev() - reverse
-  * compression
+  * gzinflate() - compression
   * str_rot() string rotation
+* put the encoding into the URL to pass IPS 
+* Use simplified variable names to hid scripts
+* Detection
+  * Search for long strings which may indicate encoding
