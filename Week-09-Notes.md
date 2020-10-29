@@ -22,3 +22,7 @@
   * Base64 - binary encoding scheme using 64 characters 
   * Susannah -> "U3awelikjashd"
   * /etc/passwd -> "apsdpOIUHfh23" 
+* Scrambling
+  * strrev() - reverse
+  * compression
+  * str_rot() string rotation
