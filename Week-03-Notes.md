@@ -29,6 +29,7 @@
   * Nessus scans begins by doing a port scan with one of its four internal port scanners (or it can optionally use Nmap) Then tries various exploits on the open ports
   * Remote scans - like a black box test, no creds to access servers, see if exploitable remotely
   * Cred scan - provide scanner with creds for admin, logs into system, performs local security checks, useful for compliance and other internal security tests.
+* Scan scripts written in NASL (Nessus Attack Scripting Language. 
 * Large scale problems
   * Very large reports
   * Filtering findings that matter hard to find
